@@ -20,4 +20,5 @@ Repository foundation and validation tooling are being prepared. There is no rel
 
 ### Changed
 
+- The archive metadata titles the record "SC NEUROMORPHIC COMPUTING SYSTEMS Mutation SNN", so it names the group the repository belongs to; only the title changes.
 - The open Dependabot updates are adopted: the development lock moves cyclonedx-bom to 9.0.0, pre-commit to 4.7.0, pytest to 9.2.0, reuse to 6.3.0 and types-pyyaml to 6.0.12.20261113; the workflows pin astral-sh/setup-uv at v10.4.0 and github/codeql-action at v4.39.5. The dependency and workflow receipts record what moved, and every pinned digest follows the changed files.
