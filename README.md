@@ -20,6 +20,7 @@ MUTATION-SNN — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/mutation-snn)](https://api.reuse.software/info/github.com/anulum/mutation-snn)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17621/badge)](https://www.bestpractices.dev/projects/17621)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985555.svg)](https://doi.org/10.5281/zenodo.24985555)
 
 Mutation SNN is being built to evaluate neuromorphic test suites using explicitly selected changes to timing, structure, numerical behavior, stochastic sources and RTL. It will retain the whole generated population, actual baseline and attempt outcomes, attributed kills, justified equivalence and unresolved cases. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed mutation-testing package, mutation runner, public mutation command or qualified mutation report.
 
@@ -41,7 +42,7 @@ Seven repository controls inspect metadata, source attribution, workflows, depen
 
 Use the exact environment in [Contributing](CONTRIBUTING.md). Named commands are make metadata, make source-provenance, make workflows, make dependencies, make docs, make inventory and make licence. Full CI/preflight belongs in CI or an explicitly admitted pre-push environment. See [Validation](VALIDATION.md).
 
-Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released mutation package, actual campaign, numerical guarantee, physical result, DOI or hosted service is claimed.
+Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff). No released mutation package, actual campaign, numerical guarantee, physical result or hosted service is claimed.
 
 ## Licence
 
