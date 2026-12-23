@@ -22,7 +22,7 @@ MUTATION-SNN — repository foundation
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17621/badge)](https://www.bestpractices.dev/projects/17621)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24985555.svg)](https://doi.org/10.5281/zenodo.24985555)
 
-Mutation SNN is being built to evaluate neuromorphic test suites using explicitly selected changes to timing, structure, numerical behavior, stochastic sources and RTL. It will retain the whole generated population, actual baseline and attempt outcomes, attributed kills, justified equivalence and unresolved cases. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed mutation-testing package, mutation runner, public mutation command or qualified mutation report.
+Mutation SNN is being built to evaluate neuromorphic test suites using explicitly selected changes to timing, structure, numerical behaviour, stochastic sources and RTL. It will retain the whole generated population, actual baseline and attempt outcomes, attributed kills, justified equivalence and unresolved cases. This checkout contains repository validation tooling and documentation. Full foundation qualification is in progress. There is no installed mutation-testing package, mutation runner, public mutation command or qualified mutation report.
 
 Mutation SNN is part of the **SC Neuromorphic Computing Systems** group (SC-NEUROMORPHIC-COMPUTING-SYSTEMS). The [group and project map](docs/ecosystem.md), shared by every repository of the group, shows the whole programme and where this repository sits in it.
 
@@ -74,6 +74,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

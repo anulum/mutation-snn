@@ -37,7 +37,7 @@ Every final generated unique mutant appears once. Retain all attempts; do not co
 
 Emit every planned class, including zero-member classes. Resolved score is exact K/(K+S), unavailable at zero denominator. A proposed unresolved descriptor (timeout+invalid_error)/N requires explicit definition adoption; justified equivalents remain separately visible. The closed report has no overall-score field. Finite score alone supplies no universal suite-adequacy verdict.
 
-Clusters partition actual survivors by complete ordered assertion-outcome tuples. Missing outcomes are not passes. Deterministic cluster order does not establish behavioral relevance; an independent scoped witness is required.
+Clusters partition actual survivors by complete ordered assertion-outcome tuples. Missing outcomes are not passes. Deterministic cluster order does not establish behavioural relevance; an independent scoped witness is required.
 
 Finite data has no inferential confidence, alpha or power. Independent Bernoulli, whole-campaign distribution, independent Welch equivalence, evidenced paired equivalence and prospective joint-decision power retain separate source-law and numerical prerequisites. Hand-selected dependent mutants are not independent trials. Retry conditioning, failed and unknown campaigns, stopping, margins and simultaneous uncertainty remain part of the declared estimand.
 

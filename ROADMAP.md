@@ -16,7 +16,7 @@ Repository identity, legal texts, architecture, governance, native documentation
 
 ## Capability milestones
 
-Admit actual operator protocols and source-specific controls for the five mutation classes. Verify each intended source change against independent behavioral witnesses and retain original evaluated suites.
+Admit actual operator protocols and source-specific controls for the five mutation classes. Verify each intended source change against independent behavioural witnesses and retain original evaluated suites.
 
 Implement complete generation, real baseline and bounded execution, all attempts, attributed classification, independently justified equivalence and correct continuation. Complete all selected populations, finite metrics and admitted statistical methods with numerical and source-law qualification.
 
