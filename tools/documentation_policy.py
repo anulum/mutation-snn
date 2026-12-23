@@ -17,9 +17,11 @@ from dataclasses import dataclass
 from pathlib import Path
 
 MAX_BYTES = 2_097_152
+#: Path of the published documentation on its host, as site_url in mkdocs.yml gives it.
+SITE_PATH = "/mutation-snn/"
 SELECTED_INPUTS = {
-    "mkdocs.yml": "9bbfcf90470e081a90a8deda40b67248b4bad136a85fb9d50762e5cd3726f2d6",
-    "tools/documentation_hooks.py": "3d55771835a05d1c20d95e7ee3611d1b1beca33e249f4edd7df234f0d22ea7a1",
+    "mkdocs.yml": "23cdc9769af9a92452b5b3cc56393ca08a675f910c700d856983ae34c30b8640",
+    "tools/documentation_hooks.py": "2f099332cbdec7d7cb50428821f1fd6ee77b86d17d8c33bac0aec4f2d47ebc6c",
     "CITATION.cff": "3659fa2d38d887f91009322aa4c32ebd3f4096dd7581f268e548956fbea1873c",
     ".zenodo.json": "49b3df5fae790ce561e280844f88f60865bea4babb31589c9fd4e298d37ba6c8",
 }
@@ -63,6 +65,8 @@ API_MODULES = frozenset(
         "workflow_rules",
         "workflow_yaml",
         "check_documentation",
+        "check_accessibility",
+        "command_runner",
         "documentation_html",
         "documentation_policy",
         "documentation_hooks",
