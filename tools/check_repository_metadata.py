@@ -22,7 +22,7 @@ REPOSITORY_NAME = "MUTATION-SNN"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/mutation-snn"
-LOCK_SHA256 = "c2eff76596dfe9cf238631bf3f511a1f45509bcd801e6bda495243f3f8a93704"
+LOCK_SHA256 = "802042264aaa57ef6b3b7c2394b7db02db4d9b4d27df2cb5c2ab38023e7dfc61"
 MAX_INPUT_BYTES = 1_048_576
 
 
