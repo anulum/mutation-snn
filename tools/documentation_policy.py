@@ -21,7 +21,7 @@ MAX_BYTES = 2_097_152
 SITE_PATH = "/mutation-snn/"
 SELECTED_INPUTS = {
     "mkdocs.yml": "23cdc9769af9a92452b5b3cc56393ca08a675f910c700d856983ae34c30b8640",
-    "tools/documentation_hooks.py": "2f099332cbdec7d7cb50428821f1fd6ee77b86d17d8c33bac0aec4f2d47ebc6c",
+    "tools/documentation_hooks.py": "7fad800fbe12ed09aec10b03e42b2b0f6d815772e81711007869432a8ae37933",
     "CITATION.cff": "3659fa2d38d887f91009322aa4c32ebd3f4096dd7581f268e548956fbea1873c",
     ".zenodo.json": "49b3df5fae790ce561e280844f88f60865bea4babb31589c9fd4e298d37ba6c8",
 }
@@ -185,7 +185,7 @@ def validate_documentation_configuration(root: Path) -> DocumentationReport:
 
     Parameters
     ----------
-    root : pathlib.Path
+    root : Path
         Caller-selected checkout; no builder or documented module is invoked.
 
     Returns
