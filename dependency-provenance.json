@@ -4225,7 +4225,7 @@
       ".github/workflows/scorecard.yml": "4e78d8f8f4f720c588051a748efd0364c0c4990264352506bf21591e1fcf191c",
       ".github/workflows/security-audit.yml": "818c9ea5bf9a31515249e7c7ec713694e0fbb97bb4323285dd62874f6929b49f",
       ".pre-commit-config.yaml": "79a97f093467b48400b6332955f59233d33a21daa9cf9c57ac625744253a305e",
-      "Makefile": "82552d7067f687136a9faf4b6595950b88854affc3fd2b0d9b716862e16657c4",
+      "Makefile": "33e91ddc3ed882603bf20bc9048cf4529140db6486dd493cce334cd06982a58d",
       "native-tool-provenance.json": "e8fc3ddbd8daed68ab99b33372acbf99771d8b1290d6df0573820cc5a15521ad",
       "pyproject.toml": "404b6160f5c333b4d2f8d0b11af28bef3793ed6d6596450ada8d534bb3cfbb39",
       "requirements-dev.in": "8dc9f9c416a0ba32b45ca323683a7780b7047e98875f7bdeae970546ce0f4ebc",
