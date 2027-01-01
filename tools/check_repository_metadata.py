@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # MUTATION-SNN — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "MUTATION-SNN"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/mutation-snn"
-LOCK_SHA256 = "115a929cbaa26834f347abeaf6fd5531c3f5b9c3339a7635a381b8b44c7d0df2"
+LOCK_SHA256 = "4fdc26db910dec652b7338c5eabbe09d570e60b0a08e674e58bdef61a3e8d0aa"
 MAX_INPUT_BYTES = 1_048_576
 
 
